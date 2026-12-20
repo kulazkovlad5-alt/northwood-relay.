@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: northwood-relay
-    runtime: node
-    plan: free
-    buildCommand: echo ok
-    startCommand: node server.js
-    healthCheckPath: /
